@@ -1,0 +1,28 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Monkey D. Luffy",
+      "age": 19,
+      "email": "luffy@example.com",
+      "gpa": 3.8,
+      "year": 2
+    },
+    {
+      "id": 2,
+      "name": "Roronoa Zoro",
+      "age": 21,
+      "email": "zoro@example.com",
+      "gpa": 3.4,
+      "year": 3
+    },
+    {
+      "id": 3,
+      "name": "Nami",
+      "age": 20,
+      "email": "nami@example.com",
+      "gpa": 3.1,
+      "year": 2
+    }
+  ]
+}
